@@ -1,2 +1,2 @@
 # codeca-labs
-Public Organization Repository for codeca-labs
+GitHub Organization Page for codeca-labs
